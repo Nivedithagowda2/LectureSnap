@@ -14,7 +14,7 @@ import fitz
 import traceback
 
 load_dotenv()
-
+ 
 app = FastAPI(title="LectureSnap")
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
 
