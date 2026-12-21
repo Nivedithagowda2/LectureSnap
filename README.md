@@ -30,7 +30,7 @@ https://lecturesnap.onrender.com/docs
 
 https://lecturesnap.onrender.com/openapi.json
 
-### 🎓 AI Teacher-Style Video Demo
+###  AI Teacher-Style Video Demo
 Demonstrates the AI-generated teacher narration and educational video output.
 
 https://youtu.be/-ZJSYHItllc
