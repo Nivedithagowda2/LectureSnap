@@ -16,7 +16,7 @@ import traceback
 load_dotenv()
  
 app = FastAPI(title="LectureSnap")
-app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"]) 
+app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])  
 
 B2_KEY_ID      = os.getenv("B2_KEY_ID")
 B2_APP_KEY     = os.getenv("B2_APP_KEY")
