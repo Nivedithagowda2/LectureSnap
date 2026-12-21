@@ -37,7 +37,7 @@ https://youtu.be/-ZJSYHItllc
 
 ---
 
-## 🚀 Features
+##  Features
 
 -  PDF, Audio & Video Processing
 -  OpenAI Whisper Transcription
@@ -214,7 +214,7 @@ This architecture aligns with the orchestration approach promoted by Genblaze an
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 | Component | Technology | 
 |---|---|
@@ -231,7 +231,7 @@ This architecture aligns with the orchestration approach promoted by Genblaze an
 
 ---
 
-## ▶ How to Run
+##   How to Run
 
 ### Step 1 — Prerequisites
 
