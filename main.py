@@ -12,7 +12,7 @@ from fastapi.staticfiles import StaticFiles
 from PIL import Image, ImageDraw, ImageFont
 import fitz
 import traceback
-
+ 
 load_dotenv()
  
 app = FastAPI(title="LectureSnap")
