@@ -39,14 +39,14 @@ https://youtu.be/-ZJSYHItllc
 
 ## 🚀 Features
 
-- 📄 PDF, Audio & Video Processing
-- 🎙 OpenAI Whisper Transcription
-- 🧠 AI Topic Identification using Groq Llama 3.1
-- 📝 Intelligent Study Notes
-- 🖼 Professional Slide Generation
-- 🗣 AI Teacher Narration
-- 🎬 Automatic Educational Video Generation
-- ☁ Backblaze B2 Cloud Storage 
+-  PDF, Audio & Video Processing
+-  OpenAI Whisper Transcription
+-  AI Topic Identification using Groq Llama 3.1
+-  Intelligent Study Notes
+-  Professional Slide Generation
+-  AI Teacher Narration
+-  Automatic Educational Video Generation
+-  Backblaze B2 Cloud Storage 
 
 ---
 
@@ -69,30 +69,30 @@ Existing tools do not solve this:
 Nobody has properly built a pipeline that goes all the way from raw input — a PDF, a video, an audio recording — to a complete, high-quality study kit including structured notes, visual slides, and a narrated teacher video, fully automatically.
 
 ---
-# 💡 Solution
+#  Solution
 
 LectureSnap automatically converts learning material into a complete study kit.
 
 Every upload becomes:
 
-✅ Structured Notes
+ Structured Notes
 
-✅ AI Topic Summary
+AI Topic Summary
 
-✅ Professional Slides
+ Professional Slides
 
-✅ Teacher-style Narrated Video
+ Teacher-style Narrated Video
 
-✅ Stored permanently on Backblaze B2
-
----
-
-
+ Stored permanently on Backblaze B2
 
 ---
 
 
-## 🏗 Architecture
+
+---
+
+
+##  Architecture
 
 ```
         Upload File
@@ -167,7 +167,7 @@ Output: `teacher_video.mp4` uploaded to Backblaze B2. Downloadable directly from
 
 ---
 
-## ☁ Why Backblaze B2
+##  Why Backblaze B2
 
 Every file produced at every stage is saved to Backblaze B2:
 
@@ -251,7 +251,7 @@ Copy `.env.example` to `.env` and fill in:
 B2_KEY_ID=your_key_id
 B2_APP_KEY=your_application_key
 B2_BUCKET_NAME=your_bucket_name
-B2_ENDPOINT=https://s3.us-east-005.backblazeb2.com
+B2_ENDPOINT=
 
 # Groq (free — get from console.groq.com, no credit card)
 GROQ_API_KEY=gsk_your_groq_key
@@ -278,7 +278,7 @@ Open your browser at **http://localhost:8000**
 
 ---
 
-## ⭐ What Makes LectureSnap Different
+##  What Makes LectureSnap Different
 
 | Feature | Traditional tools | LectureSnap |
 |---|---|---|
@@ -293,7 +293,7 @@ Open your browser at **http://localhost:8000**
 
 ---
 
-## 📂  Project Structure
+##   Project Structure
 
 ```
 lecturesnapfull/
@@ -321,7 +321,7 @@ This is not a wrapper around a single AI call. It is a multi-stage pipeline wher
 
 ---
 
-# 👩‍💻 Author
+#  Author
 
 *Built by Niveditha *
 
