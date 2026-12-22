@@ -1,11 +1,11 @@
-# 📚 LectureSnap
+#  LectureSnap
 ### Upload anything. Understand everything.
 
 > An AI-powered pipeline that turns any lecture recording, meeting video, or PDF into structured study notes, visual slides, and a teacher-style narrated video — all stored on Backblaze B2.
 
 ---
 
-## 🎥 Demo Video
+##  Demo Video
 
 > 📺 **Watch the complete LectureSnap demo on YouTube**
 
@@ -15,7 +15,7 @@
 
 🔗 https://jumpshare.com/s/KMiDfXSERt4oo6gxI9Bg
 
-## 🌐 Live Demo
+##  Live Demo
 
 LectureSnap is deployed on Render and can be accessed here:
 
